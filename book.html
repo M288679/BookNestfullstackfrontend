@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Book Module</title>
+
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1>📖 Library Book Module</h1>
+
+    <button class="logout-btn"
+            onclick="window.location.href='dashboard.html'">
+
+        ⬅ Back to Dashboard
+
+    </button>
+
+</header>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>Operations</h2>
+
+        <button id="addBookBtn">
+            Add Book
+        </button>
+
+        <button id="getAllBookBtn">
+            Get All Books
+        </button>
+
+        <button id="getBookByIdBtn">
+            Get Book By ID
+        </button>
+
+        <button id="updateBookBtn">
+            Update Book
+        </button>
+
+        <button id="deleteBookBtn">
+            Delete Book
+        </button>
+
+    </div>
+
+    <div class="content">
+
+        <div id="bookContent">
+
+            <h2>Library Book Module</h2>
+
+            <p>Select any operation.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/book.js"></script>
+
+</body>
+
+</html>

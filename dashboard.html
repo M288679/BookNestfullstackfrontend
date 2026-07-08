@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Dashboard</title>
+
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>📚 Library Management System</h1>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Left Panel -->
+        <div class="sidebar">
+
+            <h2>Entities</h2>
+
+            <button onclick="location.href='account.html'">
+                👤 Library Account
+            </button>
+
+            <button onclick="location.href='book.html'">
+                📖 Library Book
+            </button>
+
+            <button onclick="location.href='issue.html'">
+                📕 Book Issue
+            </button>
+
+            <button onclick="location.href='holdrequest.html'">
+                📚 Hold Request
+            </button>
+
+            <button onclick="location.href='finepayment.html'">
+                💰 Fine Payment
+            </button>
+
+        </div>
+
+        <!-- Right Panel -->
+        <div class="content">
+
+            <h2>Welcome to Library Dashboard</h2>
+
+            <p>
+                Select any module from the left menu.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Library Account</h3>
+                    <p>Create and Manage Library Members.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Library Book</h3>
+                    <p>Add, Update and Delete Books.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Book Issue</h3>
+                    <p>Issue and Return Books.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Hold Request</h3>
+                    <p>Reserve Books for Users.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Fine Payment</h3>
+                    <p>Manage Fine Collection.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

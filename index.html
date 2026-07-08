@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest - Your Smart Digital Library Management System</title>
+  <meta name="description" content="Explore BookNest, the premium modern digital library management system. Browse books, track borrowing, and experience a state-of-the-art literary space.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo-container" id="navLogo">
+        <img src="assets/logo.png" alt="BookNest Logo" class="logo-icon">
+        <span class="logo-text">BookNest</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Toggle navigation menu" id="hamburgerMenu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active" id="linkHome">Home</a></li>
+        <li><a href="open-library.html" class="nav-link" id="linkLibrary">Open Library</a></li>
+        <li><a href="about.html" class="nav-link" id="linkAbout">About</a></li>
+        <li><a href="contact.html" class="nav-link" id="linkContact">Contact</a></li>
+        <li class="nav-actions">
+          <a href="login.html" class="btn btn-secondary" id="btnNavLogin">Login</a>
+          <a href="register.html" class="btn btn-primary" id="btnNavRegister">Register</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <img src="assets/images/hero-bg.png" alt="Library Background" class="hero-bg-image">
+    
+    <div class="container hero-container">
+      <div class="hero-content reveal-on-scroll" data-animation="animate-slide-right">
+        <div class="hero-subtitle">
+          <svg class="sparkle-icon" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 3l2.4 4.8 5.3.8-3.8 3.8.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.8 5.3-.8L12 3z"/>
+          </svg>
+          Welcome to BookNest
+        </div>
+        <h1 class="hero-heading">Your Smart <br><span>Digital Library</span></h1>
+        <p class="hero-desc">Experience a state-of-the-art literary platform. BookNest offers seamless catalog exploration, easy borrow requests, and real-time management for library administrators.</p>
+        <div class="hero-actions">
+          <a href="open-library.html" class="btn btn-primary">Open Library</a>
+          <a href="register.html" class="btn btn-secondary">Get Started</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal-on-scroll" data-animation="animate-slide-left">
+        <!-- Floating Small Icons -->
+        <div class="floating-element fe-1">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+        </div>
+        <div class="floating-element fe-2">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+        </div>
+        <div class="floating-element fe-3">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+
+        <div class="hero-glass-card">
+          <img src="assets/images/hero-bg.png" alt="Interactive Modern Library Showcase" class="hero-illustration-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section section-bg-gradient" id="features">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Features</span>
+        <h2 class="section-title">Designed for Next-Gen Learning</h2>
+        <p class="section-desc">Discover components designed to deliver clean digital solutions for search, reservations, and management.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card reveal-on-scroll delay-1">
+          <div class="feature-card-icon">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Browse Books</h3>
+          <p class="feature-card-desc">Instantly search through thousands of digital resources, journals, and modern publications with state-of-the-art filters.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card reveal-on-scroll delay-2">
+          <div class="feature-card-icon">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Borrow Books</h3>
+          <p class="feature-card-desc">Request, reserve, and borrow resources in single clicks. Automated reminders keep track of timelines smoothly.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card reveal-on-scroll delay-3">
+          <div class="feature-card-icon">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Return Books</h3>
+          <p class="feature-card-desc">Quick return processing and digital logging ensures hassle-free catalog handovers without physical queues.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card reveal-on-scroll delay-4">
+          <div class="feature-card-icon">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="9"></rect>
+              <rect x="14" y="3" width="7" height="5"></rect>
+              <rect x="14" y="12" width="7" height="9"></rect>
+              <rect x="3" y="16" width="7" height="5"></rect>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Manage Library</h3>
+          <p class="feature-card-desc">Comprehensive administrative panels to oversee book inventories, user roles, logs, and library statistics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-value" data-target="25000">0+</div>
+        <div class="stat-label">Total Books</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-target="1500">0+</div>
+        <div class="stat-label">Active Members</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-target="12">0+</div>
+        <div class="stat-label">Libraries Connected</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-target="8700">0+</div>
+        <div class="stat-label">Borrowed Books</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-img-container reveal-on-scroll" data-animation="animate-slide-right">
+        <img src="assets/images/hero-bg.png" alt="BookNest Team Illustration">
+        <div class="about-img-glass-overlay">
+          <h4>99.9%</h4>
+          <p>System Uptime & Availability</p>
+        </div>
+      </div>
+
+      <div class="about-content reveal-on-scroll" data-animation="animate-slide-left">
+        <span class="section-subtitle">About BookNest</span>
+        <h3>Bridging Readers & Knowledge</h3>
+        <p class="section-desc">BookNest is a premium web environment designed to simplify administrative workflows and optimize user experiences in physical and virtual libraries alike.</p>
+        
+        <div class="about-timeline">
+          <div class="timeline-item">
+            <h4 class="timeline-title">Seamless Organization</h4>
+            <p class="timeline-desc">Modern relational categorization, tagging, and search indexes built to find your books instantly.</p>
+          </div>
+          <div class="timeline-item">
+            <h4 class="timeline-title">Role-Based Access Control</h4>
+            <p class="timeline-desc">Distinction between Library Patrons, Librarians, and Chief Librarians ensuring proper security models.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-bg-gradient" id="contact">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">We'd love to hear from you</h2>
+        <p class="section-desc">Have questions or want to implement BookNest in your academic institution? Contact our project team.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-on-scroll" data-animation="animate-slide-right">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Email Support</h4>
+              <p>support@booknest.edu</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Phone</h4>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p>Academic District, Science Building B</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container reveal-on-scroll" data-animation="animate-slide-left">
+          <div class="form-success-alert" id="successAlert"></div>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="name" class="form-control" placeholder=" " required>
+              <label for="name" class="form-label">Full Name</label>
+              <div class="form-error" id="nameError">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span>This field is required.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" class="form-control" placeholder=" " required>
+              <label for="email" class="form-label">Email Address</label>
+              <div class="form-error" id="emailError">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span>Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" rows="5" class="form-control" placeholder=" " required></textarea>
+              <label for="message" class="form-label">Your Message</label>
+              <div class="form-error" id="messageError">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span>Message cannot be empty.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary auth-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-logo-desc">
+        <a href="index.html" class="logo-container">
+          <img src="assets/logo.png" alt="BookNest Logo" class="logo-icon">
+          <span class="logo-text">BookNest</span>
+        </a>
+        <p>A contemporary solution transforming traditional reading zones into interactive, fully optimized digital learning centers.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="open-library.html">Open Library</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Social Links</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 BookNest. Created for premium academic catalog showcase.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Local landing page validation/interaction
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('name');
+      const email = document.getElementById('email');
+      const message = document.getElementById('message');
+      
+      const nameError = document.getElementById('nameError');
+      const emailError = document.getElementById('emailError');
+      const messageError = document.getElementById('messageError');
+      const successAlert = document.getElementById('successAlert');
+      
+      let isValid = true;
+      
+      nameError.style.display = 'none';
+      emailError.style.display = 'none';
+      messageError.style.display = 'none';
+      successAlert.style.display = 'none';
+      
+      if (!name.value.trim()) {
+        nameError.style.display = 'flex';
+        isValid = false;
+      }
+      
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!email.value.trim() || !re.test(email.value.trim())) {
+        emailError.style.display = 'flex';
+        isValid = false;
+      }
+      
+      if (!message.value.trim()) {
+        messageError.style.display = 'flex';
+        isValid = false;
+      }
+      
+      if (isValid) {
+        successAlert.textContent = "Thank you! Your message was sent successfully.";
+        successAlert.style.display = "block";
+        name.value = "";
+        email.value = "";
+        message.value = "";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* css/register.css */
+@import url('login.css');
+
+/* Register card needs to be slightly wider to accommodate more details */
+.auth-card.register-card {
+  max-width: 540px;
+}
+
+/* Password eye toggle */
+.password-toggle-wrapper {
+  position: relative;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+}
+
+/* Password Strength Indicator */
+.password-strength-container {
+  margin-top: -12px;
+  margin-bottom: 24px;
+}
+
+.password-strength-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: rgba(65, 105, 225, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.password-strength-bar {
+  height: 100%;
+  width: 0%;
+  transition: all 0.4s ease;
+  border-radius: 3px;
+}
+
+.strength-weak {
+  width: 33.33%;
+  background-color: #EF4444;
+}
+
+.strength-medium {
+  width: 66.66%;
+  background-color: #F59E0B;
+}
+
+.strength-strong {
+  width: 100%;
+  background-color: #10B981;
+}
+
+.password-strength-text {
+  font-size: 0.8rem;
+  color: #64748B;
+  display: block;
+}
+
+/* Select Dropdown styling matching input controls */
+.form-select-control {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='none' stroke='%2364748B' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><polyline points='6 9 12 15 18 9'></polyline></svg>");
+  background-repeat: no-repeat;
+  background-position: right 20px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+.form-select-control option {
+  background: #FFFFFF;
+  color: #1E293B;
+}

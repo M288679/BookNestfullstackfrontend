@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Issue Module</title>
+
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1>📕 Book Issue Module</h1>
+
+    <button class="logout-btn"
+            onclick="window.location.href='dashboard.html'">
+
+        ⬅ Back to Dashboard
+
+    </button>
+
+</header>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>Operations</h2>
+
+        <button id="addIssueBtn">
+            Add Issue
+        </button>
+
+        <button id="getAllIssueBtn">
+            Get All Issues
+        </button>
+
+        <button id="getIssueByIdBtn">
+            Get Issue By ID
+        </button>
+
+        <button id="updateIssueBtn">
+            Update Issue
+        </button>
+
+        <button id="deleteIssueBtn">
+            Delete Issue
+        </button>
+
+    </div>
+
+    <div class="content">
+
+        <div id="issueContent">
+
+            <h2>Book Issue Module</h2>
+
+            <p>Select any operation.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/issue.js"></script>
+
+</body>
+
+</html>
